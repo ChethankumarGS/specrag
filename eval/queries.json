@@ -1,0 +1,11 @@
+[
+  {"q": "What is the supply voltage of the PT-200?", "source": "PT-200_datasheet.md", "section": "specifications"},
+  {"q": "How often should the PT-200 be calibrated?", "source": "PT-200_datasheet.md", "section": "calibration"},
+  {"q": "What mA output is expected at 5 bar?", "source": "PT-200_datasheet.md", "section": "calibration"},
+  {"q": "Where should the cable shield be grounded?", "source": "PT-200_datasheet.md", "section": "wiring"},
+  {"q": "When should the transmitter be replaced for zero drift?", "source": "PT-200_datasheet.md", "section": "maintenance"},
+  {"q": "How long to wait for the oven to stabilise before loading?", "source": "lab_oven_SOP.md", "section": "startup"},
+  {"q": "What is the maximum load per shelf in the oven?", "source": "lab_oven_SOP.md", "section": "loading"},
+  {"q": "How often is oven temperature verified and what tolerance applies?", "source": "lab_oven_SOP.md", "section": "temperature-verification"},
+  {"q": "What to do if there is smoke from the oven?", "source": "lab_oven_SOP.md", "section": "emergency"}
+]
